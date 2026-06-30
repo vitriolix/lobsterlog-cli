@@ -1,0 +1,83 @@
+# Build artifacts
+build/
+.gradle/
+*.kexe
+*.kexe.dSYM
+
+# Project config
+.lobsterlog-config.json
+.env
+browse.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+*.orig
+
+# Android Studio
+.gradle/
+local.properties
+.classpath
+.project
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# Claude Code / Claude.ai
+.claude/
+!.claude/settings.json
+.claude/settings.local.json
+
+# Vim / Neovim
+.vim/
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+.sublime/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/
+.nb-gradle/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+*.swiftpm
+
+# General
+*.log
+*.tmp
+*.bak
+*.swp
+node_modules/
+*.pid

@@ -1,0 +1,32 @@
+#compdef _loblog loblog loblog.kexe
+
+_loblog() {
+    local -a commands
+    commands=(
+        'parse:Scan vault files and check for environment leak warnings'
+        'sync:Provision private repository, untrack secrets, and push to cloud'
+        'browse:Generate and open the interactive web dashboard'
+        'register-daemon:Set up macOS launchd daemon for background periodic syncs'
+        'test-blacklist:Scan environment and vault for active secret leaks'
+        'help:Show usage and subcommand manual'
+    )
+
+    _arguments -C \
+        '1:cmd:->command' \
+        '*:args:->args'
+
+    case "$state" in
+        command)
+            _describe -t commands 'loblog commands' commands
+            ;;
+        args)
+            case "$words[1]" in
+                *)
+                    _files
+                    ;;
+            esac
+            ;;
+    esac
+}
+
+_loblog "$@"

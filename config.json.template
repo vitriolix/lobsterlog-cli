@@ -1,0 +1,22 @@
+{
+  "project_name": "my-project",
+  "vault_path": "~/lobsterlog-vault",
+  "sync_interval_minutes": 15,
+  "blacklist_keys": [
+    "AWS_ACCESS_KEY_ID",
+    "AWS_SECRET_ACCESS_KEY",
+    "GITHUB_TOKEN",
+    "GIT_AUTH_TOKEN",
+    "SECRET_KEY",
+    "PASSWORD",
+    "API_KEY",
+    "PRIVATE_KEY",
+    "SSH_PRIVATE_KEY",
+    "STRIPE_API_KEY",
+    "DATABASE_URL",
+    "HEROKU_API_KEY",
+    "DOCKER_AUTH",
+    "GEMINI_API_KEY",
+    "OPENAI_API_KEY"
+  ]
+}
